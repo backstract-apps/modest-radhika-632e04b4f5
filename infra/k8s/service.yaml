@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: modest-radhika-632e04b4f5-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: modest-radhika-632e04b4f5
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
